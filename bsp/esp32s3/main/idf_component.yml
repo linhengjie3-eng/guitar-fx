@@ -1,0 +1,7 @@
+dependencies:
+  idf: ">=5.1"
+  lvgl/lvgl: "9.2.2"
+  # 2.7.2 是最后一个支持 IDF 5.1 的版本（2.8+ 要求 IDF >=5.2）
+  espressif/esp_lvgl_port: "2.7.2"
+  # 2.1.0 要求 IDF >=5.2，所以锁 2.0.2（要求 IDF >=4.4）
+  espressif/esp_lcd_ili9341: "2.0.2"

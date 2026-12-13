@@ -1,0 +1,17 @@
+# ESP-IDF / 编译产物
+build/
+build*/
+managed_components/
+out/
+*.obj
+*.o
+*.a
+*.elf
+*.bin
+*.map
+*.log
+sdkconfig.old
+.vscode/.browse*
+
+# PC 端构建
+pc/build/

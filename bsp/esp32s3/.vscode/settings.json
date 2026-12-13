@@ -1,0 +1,13 @@
+{
+  "idf.adapterTargetName": "esp32s3",
+  "idf.flashType": "UART",
+  "idf.monitorBaudRate": "115200",
+  "idf.openOcdConfigs": [
+    "board/esp32s3-builtin.cfg"
+  ],
+  "idf.espIdfPathWin": "c:\\Espressif\\frameworks\\esp-idf-v5.1.2",
+  "idf.toolsPathWin": "c:\\Espressif\\tools",
+  "idf.pythonInstallPath": "c:\\Espressif\\tools\\tools\\idf-python\\3.11.2\\python.exe",
+  "files.encoding": "utf8",
+  "C_Cpp.default.configurationProvider": "espressif.esp-idf-extension"
+}
